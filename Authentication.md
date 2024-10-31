@@ -8,7 +8,10 @@ Why:
 
 ## auth0
 
-https://github.com/AIToolsLab/writing-tools/blob/auth0/add-in/src/pages/login/index.tsx
+The work is split over two branches:
+
+- the `auth0` branch addresses the restrictions of the Word dialog API, e.g., using a popup.jsx. See https://github.com/AIToolsLab/writing-tools/blob/auth0/add-in/src/pages/login/index.tsx -- but it doesn't use the React client library, and incorrectly handles the access tokens (i.e., backend doesn't work)
+- the `dev` branch uses the React client library to do the right thing regarding access tokens, but doesn't actually play right by the restrictions of the Word dialog API. https://github.com/AIToolsLab/writing-tools/commit/6bc14bc3885ef188d74ffb58838d2441ae490964
 
 ## Microsoft Entra (MSAL)
 
